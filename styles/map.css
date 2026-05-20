@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(252, 247, 247);
+}
+
+#map {
+    width: 100%;
+    height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 340px;
+    height: 100%;
+    background-color: #e3ffe2ef; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 24px;
+    z-index: 1000;
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.sidebar.hidden {
+    transform: translateX(100%);
+}
+
+#closeSidebar {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(24, 189, 106);
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    float: right;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+}
+
+#sidebar-content > * {
+    margin-bottom: 16px;
+}
+
+#sidebar-content h3 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: #194d05;
+}
+
+#sidebar-content h4 {
+    font-size: 1.2rem;
+    color: #194d05;
+    margin-bottom: 8px;
+}
+
+#sidebar-content p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+#sidebar-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+#sidebar-content li {
+    background-color: #ffffff;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#sidebar-content li:hover {
+    background-color: #daffcb;
+    box-shadow: 5px 10px #18bd6a38;
+    transform: translateY(-3px);
+}
+
+@media(max-width: 700px){
+    .sidebar {
+        width: 100%;
+        border-radius: 0;
+    }
+}
+
+.click-x {
+    font-size: 22px;
+    font-weight: bold;
+    color: red;
+    text-shadow: 1px 1px 2px black;
+    pointer-events: none;
+}
+
+.companies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.company-card {
+    background: #ffffff;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.company-card h4 {
+    margin-bottom: 6px;
+    color: #194d05;
+}
+
+.role-emitent {
+    border-left: 6px solid #18bd6a;
+}
+
+.role-destinatar {
+    border-left: 6px solid #4a90e2;
+}

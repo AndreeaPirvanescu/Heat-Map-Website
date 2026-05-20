@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+.playwrite-au-tas-body {
+  font-family: "Playwrite AU TAS", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(252, 247, 247);
+}
+
+.carduri {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px 0;
+  padding: 30px;
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 400;
+  color: #194d05;
+  padding: 1rem 0;
+}
+
+p {
+  font-size: 1rem;
+  padding-bottom: 1rem;
+}
+
+.card {
+  flex: 1 1 30%;
+  background-color: #e3ffe2ef;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.card:hover {
+  background-color: #daffcb;
+  box-shadow: 5px 10px #18bd6a38;
+  transform: translateY(-10px);
+}
+
+.buton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: rgb(24, 189, 106);
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  p {
+    font-size: 0.8rem;
+  }
+}
